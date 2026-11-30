@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-23",
- "window_note": "Weekly update 2026-11-23: papers created in Crossref since 2026-11-05 (1-week window plus overlap, up to 15 per journal; none capped); 71 older Elsevier abstracts filled from IDEAS/RePEc; book reviews excluded; themes and one-sentence summaries assigned per paper.",
+ "updated": "2026-11-30",
+ "window_note": "Weekly update 2026-11-30: papers created in Crossref since 2026-11-16 (1-week window plus overlap; W=1, cap 15 per journal; Cities capped at 15 of 75 new items); book reviews excluded; Elsevier API reachable but returned no abstracts (unentitled), IDEAS/RePEc had no new matches; themes and one-sentence summaries assigned per paper.",
  "themes": [
   [
    "China's regional & urban transformation",
