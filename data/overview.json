@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30",
- "window_note": "Weekly update 2026-11-30: papers created in Crossref since 2026-11-16 (1-week window plus overlap; W=1, cap 15 per journal; Cities capped at 15 of 75 new items); book reviews excluded; Elsevier API reachable but returned no abstracts (unentitled), IDEAS/RePEc had no new matches; themes and one-sentence summaries assigned per paper.",
+ "updated": "2026-12-07",
+ "window_note": "Weekly update 2026-12-07: papers created in Crossref since 2026-11-24 (1-week window plus overlap; W=1, cap 15 per journal; Journal of Rural Studies, Cities and Transportation Research Part A capped at 15); book reviews excluded; Elsevier API reachable but abstract views unauthorized from the cloud (no abstracts), SpringerLink served a bot challenge, IDEAS/RePEc had no new matches for blank abstracts; themes and one-sentence summaries assigned per paper.",
  "themes": [
   [
    "China's regional & urban transformation",
@@ -69,7 +69,7 @@
   {
    "id": "rural",
    "label": "Rural communities & land",
-   "desc": "Rural communities & care, village governance, land use & rights, rural development."
+   "desc": "Rural communities & care, village governance, land use & rights, rural development, rural tourism & identity."
   },
   {
    "id": "agfood",
