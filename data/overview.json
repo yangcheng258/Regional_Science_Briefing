@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "window_note": "Weekly update 2026-12-07: papers created in Crossref since 2026-11-24 (1-week window plus overlap; W=1, cap 15 per journal; Journal of Rural Studies, Cities and Transportation Research Part A capped at 15); book reviews excluded; Elsevier API reachable but abstract views unauthorized from the cloud (no abstracts), SpringerLink served a bot challenge, IDEAS/RePEc had no new matches for blank abstracts; themes and one-sentence summaries assigned per paper.",
+ "updated": "2026-12-14",
+ "window_note": "Weekly update 2026-12-14: papers created in Crossref since 2026-11-30 (1-week window plus overlap; W=1, cap 15 per journal; Cities and Land Use Policy capped at 15); book reviews, corrections and editorial-board notices excluded; inbox empty; Elsevier API reachable but abstract text still unauthorized from the cloud (no abstracts), 23 new papers carry Crossref-deposited abstracts; themes and one-sentence summaries assigned per paper.",
  "themes": [
   [
    "China's regional & urban transformation",
@@ -49,7 +49,7 @@
   {
    "id": "policy",
    "label": "Place-based policy & inequality",
-   "desc": "Structural funds, development zones, CRA, unintended policy consequences, regional inequality measurement."
+   "desc": "Structural funds, development zones, CRA, unintended policy consequences, regional inequality measurement, mission-oriented industrial policy."
   },
   {
    "id": "transport",
@@ -74,7 +74,7 @@
   {
    "id": "agfood",
    "label": "Agriculture & food",
-   "desc": "Farm production & policy, crop insurance, livestock, food systems & food security."
+   "desc": "Farm production & policy, crop insurance, livestock, food systems & food security, organic transition, pesticide policy."
   },
   {
    "id": "resources",

@@ -47329,5 +47329,2422 @@
    "policy"
   ],
   "summary": "Proposes robust diagnostics for local Moran statistics in the presence of outliers."
+ },
+ {
+  "journal": "Journal of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-11",
+  "title": "Ethnic Segregation and the Role of Amenities, Crime, and Housing",
+  "authors": "Daniel Halvarsson; Martin Korpi; Özge Öner; William A. V. Clark; Oana Mihaescu; John Östh; Olof Bäckman",
+  "keywords": "",
+  "abstract": "Using geo‐coded full population register data for the three largest metropolitan areas in Sweden, 1993–2016, this paper estimates the level and pace of ethnic segregation, examines possible tipping points in its development, and gauges the importance and interaction of several moderating factors such as crime, housing area tenure‐type mix, and access to various amenities. We use OLS and 2SLS to estimate and compare outcomes for two separate geographic levels; 250 × 250 square‐meter grids and SAMS areas (roughly equivalent to US census tracts), and shift‐share and quasi‐experiment techniques to address causality. On average, we find that for every percentage point increase in immigration, native growth is reduced by around −0.13 percentage points. Crime levels do not significantly exacerbate developments while factors such as housing area tenure‐type mix and access to various amenities have only modest moderating effects, consistent with Schelling‐type mechanisms playing an important role in segregation developments. As for tipping point estimation, we use repeated random sampling (Monte Carlo) and probe both the twin methodological approaches suggested in the literature. When gauging their relevance in explaining factual population developments, our estimated tipping points turn insignificant when adding other types of neighborhood level controls. Rather than subject to structural breaks, our results therefore suggest that segregation processes are more continuous in terms of their dynamics (albeit, steeply nonlinear).",
+  "doi": "10.1111/jors.70113",
+  "url": "https://doi.org/10.1111/jors.70113",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "labor"
+  ],
+  "summary": "Uses Swedish register data for the three largest metros (1993–2016) to measure ethnic segregation, test for tipping points, and gauge the roles of amenities, crime and housing."
+ },
+ {
+  "journal": "Journal of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "Homeownership, Housing Markets, and the Convergence Dynamics of Wealth Concentration in OECD Countries",
+  "authors": "Jalal Siddiki; Prakash Singh; Zerui Wu",
+  "keywords": "",
+  "abstract": "Rising wealth concentration across countries has contributed to increasing social discontent, inefficient resource allocation, and greater vulnerability to economic and financial crises. Compared to income inequality, wealth concentration exerts a deeper and more persistent influence on economic and social outcomes, with housing emerging as a major driver of this process. Despite its importance, little is known about the cross‐country dynamics of wealth concentration convergence and the roles of homeownership and housing market conditions in shaping them. This paper addresses this gap by examining the convergence dynamics of top‐1% and top‐10% wealth shares across 33 countries, predominantly OECD members, over the post‐Global Financial Crisis period. The findings provide evidence of club convergence—whereby countries converge toward different steady‐state levels of wealth concentration—rather than global convergence. Homeownership is consistently associated with lower wealth concentration across specifications, with statistically significant effects for the top‐10% wealth share in the pre‐period and broader macro‐financial robustness checks. Mortgage market depth exhibits a consistent directional asymmetry across the top‐1% and top‐10% wealth shares. Labor productivity emerges as the single most robust structural correlate of club membership, with higher productivity significantly associated with a lower probability of belonging to high‐wealth‐concentration clubs under both measures. By contrast, higher per capita income is associated with membership in higher top‐1% wealth‐concentration clubs. These findings highlight the importance of inclusive homeownership, productivity‐enhancing growth, and broader structural conditions in reducing wealth concentration across OECD economies.",
+  "doi": "10.1111/jors.70116",
+  "url": "https://doi.org/10.1111/jors.70116",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "policy"
+  ],
+  "summary": "Examines how homeownership and housing markets relate to the convergence dynamics of wealth concentration across OECD countries."
+ },
+ {
+  "journal": "Papers in Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-12",
+  "title": "Measuring the Logistics Function in Regional Economies: A Multi-Method Input-Output Approach",
+  "authors": "Fidel Castro-Rodríguez; Eduardo L. Giménez",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.pirs.2026.100180",
+  "url": "https://doi.org/10.1016/j.pirs.2026.100180",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "markets"
+  ],
+  "summary": "Proposes a multi-method input-output approach to measure the logistics function in regional economies."
+ },
+ {
+  "journal": "Annals of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Losing banks, losing people? Bank desertification and population dynamics in Italian municipalities",
+  "authors": "Luca Pennacchio",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s00168-026-01607-2",
+  "url": "https://doi.org/10.1007/s00168-026-01607-2",
+  "added": "2026-12-14",
+  "themes": [
+   "policy",
+   "labor"
+  ],
+  "summary": "Asks whether the loss of bank branches is associated with population decline in Italian municipalities."
+ },
+ {
+  "journal": "Annals of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-12",
+  "title": "BTS in the city: divergent patterns of population presence and mobility during a concert in Central Seoul",
+  "authors": "Yoojin Oh; Jinghong Zhang; Tae-Hyoung Tommy Gim",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s00168-026-01610-7",
+  "url": "https://doi.org/10.1007/s00168-026-01610-7",
+  "added": "2026-12-14",
+  "themes": [
+   "transport"
+  ],
+  "summary": "Tracks divergent patterns of population presence and mobility in central Seoul during a BTS concert."
+ },
+ {
+  "journal": "Annals of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "Endogenous market size, partial privatization, and urban structure",
+  "authors": "Tohru Naito",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s00168-026-01605-4",
+  "url": "https://doi.org/10.1007/s00168-026-01605-4",
+  "added": "2026-12-14",
+  "themes": [
+   "policy",
+   "markets"
+  ],
+  "summary": "Develops a theoretical model linking endogenous market size, partial privatization and urban structure."
+ },
+ {
+  "journal": "Regional Science and Urban Economics",
+  "group": "Core regional science",
+  "date": "2026-12-10",
+  "title": "Capital Follows Talent: Human Capital Shocks, the Spatial Reallocation of Investment, and Regional Inequality",
+  "authors": "Fan He; Zhichen Huang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.regsciurbeco.2026.104306",
+  "url": "https://doi.org/10.1016/j.regsciurbeco.2026.104306",
+  "added": "2026-12-14",
+  "themes": [
+   "labor",
+   "policy"
+  ],
+  "summary": "Studies how human capital shocks redirect investment across space and affect regional inequality."
+ },
+ {
+  "journal": "Regional Science and Urban Economics",
+  "group": "Core regional science",
+  "date": "2026-12-10",
+  "title": "The spatial distribution of the homeownership racial gap",
+  "authors": "Paul E. Carrillo; Rujia Li",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.regsciurbeco.2026.104304",
+  "url": "https://doi.org/10.1016/j.regsciurbeco.2026.104304",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "policy"
+  ],
+  "summary": "Maps the spatial distribution of the racial gap in homeownership."
+ },
+ {
+  "journal": "Regional Science and Urban Economics",
+  "group": "Core regional science",
+  "date": "2026-12-11",
+  "title": "Detours from Education? The Unintended Impact of Highways on Human Capital Investment in China",
+  "authors": "Yajie Sun; Kecen Jing",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.regsciurbeco.2026.104316",
+  "url": "https://doi.org/10.1016/j.regsciurbeco.2026.104316",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "labor"
+  ],
+  "summary": "Examines an unintended effect of highways on human capital investment in China."
+ },
+ {
+  "journal": "Regional Science and Urban Economics",
+  "group": "Core regional science",
+  "date": "2026-12-12",
+  "title": "Acoustic zoning and firm value: Evidence from China",
+  "authors": "Zihao Qu; Xu Zhang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.regsciurbeco.2026.104314",
+  "url": "https://doi.org/10.1016/j.regsciurbeco.2026.104314",
+  "added": "2026-12-14",
+  "themes": [
+   "policy",
+   "markets"
+  ],
+  "summary": "Estimates the effect of acoustic (noise) zoning on firm value using evidence from China."
+ },
+ {
+  "journal": "Regional Studies",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Knowledge-intensive business service networks and the commercialisation of circular business model innovation",
+  "authors": "Jianhua Zhang; Hauke Ward; Milad Abbasiharofteh",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00343404.2026.2751524",
+  "url": "https://doi.org/10.1080/00343404.2026.2751524",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "digital"
+  ],
+  "summary": "Examines how knowledge-intensive business service networks support the commercialisation of circular business model innovation."
+ },
+ {
+  "journal": "Regional Studies",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Policy fragmentation and NEET outcomes in England: temporal dynamics, place and institutional boundaries",
+  "authors": "Carolina Guinesi Mattos Borges; Maria Abreu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00343404.2026.2751525",
+  "url": "https://doi.org/10.1080/00343404.2026.2751525",
+  "added": "2026-12-14",
+  "themes": [
+   "labor",
+   "policy"
+  ],
+  "summary": "Analyses how policy fragmentation, place and institutional boundaries shape NEET outcomes in England over time."
+ },
+ {
+  "journal": "Regional Studies",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Mission-oriented industrial policy: between ambition, implementation and regional development",
+  "authors": "Francesco Cappellano; Benedikt Walker; Robert Hassink",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00343404.2026.2754144",
+  "url": "https://doi.org/10.1080/00343404.2026.2754144",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Discusses mission-oriented industrial policy between ambition, implementation and regional development."
+ },
+ {
+  "journal": "Regional Studies",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Artificial intelligence: A driver of inclusive development and shared prosperity for the Global South",
+  "authors": "Ikpe Justice Akpan",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00343404.2026.2766008",
+  "url": "https://doi.org/10.1080/00343404.2026.2766008",
+  "added": "2026-12-14",
+  "themes": [
+   "digital",
+   "policy"
+  ],
+  "summary": "Argues the case for artificial intelligence as a driver of inclusive development in the Global South."
+ },
+ {
+  "journal": "Regional Studies",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "Mission-oriented industrial policy for regional development: the potential for industrial coworking spaces?",
+  "authors": "Jack Laurie Harris",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00343404.2026.2744216",
+  "url": "https://doi.org/10.1080/00343404.2026.2744216",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Explores the potential of industrial coworking spaces within mission-oriented industrial policy for regional development."
+ },
+ {
+  "journal": "Regional Studies",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "How policymakers navigate the interplay between directionality and subsidiarity in mission-oriented innovation policy",
+  "authors": "Christina Dienhart; Elisa Villani; David Antons; Bastian Kindermann; Torsten-Oliver Salge",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00343404.2026.2754150",
+  "url": "https://doi.org/10.1080/00343404.2026.2754150",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Examines how policymakers balance directionality and subsidiarity in mission-oriented innovation policy."
+ },
+ {
+  "journal": "Spatial Economic Analysis",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Constrained estimation of spatial weight matrices via adaptive LASSO: mitigating structural saturation",
+  "authors": "Jukina Hatakeyama",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/17421772.2026.2754069",
+  "url": "https://doi.org/10.1080/17421772.2026.2754069",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Proposes constrained adaptive-LASSO estimation of spatial weight matrices to mitigate structural saturation."
+ },
+ {
+  "journal": "Spatial Economic Analysis",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Dynamic spatial panel data models with fixed effects: alternative approaches and application",
+  "authors": "Liyao Li; Xiaoyu Meng; Zhenlin Yang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/17421772.2026.2764896",
+  "url": "https://doi.org/10.1080/17421772.2026.2764896",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Compares alternative estimation approaches for dynamic spatial panel data models with fixed effects, with an application."
+ },
+ {
+  "journal": "Journal of Economic Geography",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-10",
+  "title": "Infrastructure complementarities and local economic growth: evidence from electrification and highway construction in Brazil",
+  "authors": "Harris Selod; Jevgenijs Steinbuks; Ian Trotter; Brian Blankespoor",
+  "keywords": "",
+  "abstract": "This study uses three decades of data on Brazilian municipalities to study the separate and joint impacts of highway and electricity infrastructure access on local economic activity. The identification strategy employs difference-in-differences estimators with a staggered adoption design. The results show strong contemporaneous effects of electrifying municipalities that already have access to a highway on municipal gross value added per capita—an effect indicative of complementarity of infrastructure investment—whereas electrification or highway provision alone have no effect on average. Infrastructure investments also facilitated structural transformation effects, with both types of infrastructure access durably spurring the growth of the industrial output share.",
+  "doi": "10.1093/jeg/lbag080",
+  "url": "https://doi.org/10.1093/jeg/lbag080",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "policy"
+  ],
+  "summary": "Uses three decades of Brazilian municipal data and difference-in-differences to estimate the separate and joint effects of highway and electricity access on local economic activity."
+ },
+ {
+  "journal": "Economic Geography",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-07",
+  "title": "Economic Geography in China: Historic Threads, National Imprints, and Global Engagement",
+  "authors": "Fenghua Pan; Bo Niu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00130095.2026.2756435",
+  "url": "https://doi.org/10.1080/00130095.2026.2756435",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Reviews the development of economic geography in China, its historic threads, national imprints and global engagement."
+ },
+ {
+  "journal": "Economic Geography",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-07",
+  "title": "The Gritty Door: Hustling the Asset Economy from Below",
+  "authors": "Sarah Klosterkamp",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/00130095.2026.2766141",
+  "url": "https://doi.org/10.1080/00130095.2026.2766141",
+  "added": "2026-12-14",
+  "themes": [
+   "housing"
+  ],
+  "summary": "Explores how people hustle the asset economy from below."
+ },
+ {
+  "journal": "Environment and Planning A",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-13",
+  "title": "Resisting racial capitalism: Platforms, private hire drivers and class struggle in the gig-economy",
+  "authors": "Joe Kearsey; Nick Clare",
+  "keywords": "",
+  "abstract": "The exploitation of migrant and racialised workers has been a key focus of discussion on the gig-economy, with recent studies highlighting how processes of racialisation have structured platform work. Despite this, racism and anti-racist struggle are rarely centred in contemporary analysis of platform worker contestations. By drawing on a case study among platform-based private hire drivers in London, this paper will highlight the ways in which racialised differentiation materially structures the working class, shaping the historically determined and geographically variegated terrain upon which class struggles emerge. In doing so, it will identify the integral role of anti-racist struggles in emergent forms of platform worker organisation, while highlighting how working-class and subaltern resistance shapes the contours of racial capitalism.",
+  "doi": "10.1177/0308518x261503814",
+  "url": "https://doi.org/10.1177/0308518x261503814",
+  "added": "2026-12-14",
+  "themes": [
+   "labor",
+   "digital"
+  ],
+  "summary": "Centres racism and anti-racist struggle in analysing platform work among private hire drivers in the gig economy."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-11-30",
+  "title": "Rural gentrification – a systematic literature review",
+  "authors": "Kyra Tomay; Éva Orbán; Bence Völgyi; Bernadett Csurgó",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104536",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104536",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "housing"
+  ],
+  "summary": "Systematically reviews the literature on rural gentrification."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-11-30",
+  "title": "More than displacement: Rural gentrification as the reconfiguration of space-producing practices in China",
+  "authors": "Lilin Zhao; Yurou Bai; Jinlong Gao",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104541",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104541",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "housing"
+  ],
+  "summary": "Reframes rural gentrification in China as a reconfiguration of space-producing practices beyond displacement."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-11-30",
+  "title": "Employing smallholder farmers to practise sustainable farming in China: A systemic approach",
+  "authors": "Zheng-Hong Kong",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104538",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104538",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "rural"
+  ],
+  "summary": "Takes a systemic approach to employing smallholder farmers to practise sustainable farming in China."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-11-30",
+  "title": "From productivism to silence: How policy discourses normalize corn expansion in rural Indonesia",
+  "authors": "Rahmadi Rahmadi; Muhammad Iqbal Gunawan; Mulyani Mulyani; Nurhady Sirimorok; Truly Santika; Muhammad Alif K. Sahide",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104539",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104539",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "rural"
+  ],
+  "summary": "Analyses how policy discourses normalize corn expansion in rural Indonesia."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-09",
+  "title": "“There's a lot of services out there, but people are connecting to our service”: A qualitative exploration of the Stay Afloat mental health initiative for Australian seafood workers",
+  "authors": "Chloe Fletcher; Donna Hughes-Barton; Gemma Skaczkowski; Nicholas Procter; Kate M. Gunn",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104572",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104572",
+  "added": "2026-12-14",
+  "themes": [
+   "health",
+   "rural"
+  ],
+  "summary": "Qualitatively explores the Stay Afloat mental health initiative for Australian seafood workers."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-09",
+  "title": "Overcoming lock-ins through transformative change? Insights from olive farmers' preferences in Southern Spain",
+  "authors": "Maritza Satama-Bermeo; Laura García-Espigares; Manuel González de Molina; Gloria I. Guzmán; Roland Olschewski",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104570",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104570",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "rural"
+  ],
+  "summary": "Uses olive farmers' preferences in southern Spain to examine whether transformative change can overcome lock-ins."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-09",
+  "title": "Agricultural burning and the governance of environmental harm: Stakeholder positioning and collaborative pathways in northern Thailand",
+  "authors": "Pipattawade Wannaree",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104575",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104575",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "health"
+  ],
+  "summary": "Examines stakeholder positioning and collaborative governance pathways around agricultural burning in northern Thailand."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-09",
+  "title": "The Engagement Ecology Framework. Rethinking participant engagement, research fatigue and the role of the ‘good researcher’",
+  "authors": "Caroline Nye; Rebecca Wheeler",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104542",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104542",
+  "added": "2026-12-14",
+  "themes": [
+   "rural"
+  ],
+  "summary": "Proposes an Engagement Ecology Framework for rethinking participant engagement and research fatigue in rural research."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "Back-to-the-land and beyond: Prefigurative politics and conditions for transformative change",
+  "authors": "Emil Sandström; Nora Wahlström; Jan Amcoff; Rebecka Milestad",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104564",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104564",
+  "added": "2026-12-14",
+  "themes": [
+   "rural"
+  ],
+  "summary": "Examines back-to-the-land movements, prefigurative politics and the conditions for transformative change."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "Governance through delay: Sustaining the socio-space of conflict and producing slow violence in a Quilombola territory in Brazil",
+  "authors": "Vinicius Genaro; Elke Cordeiro de Moraes Rêgo Brandão; Istvan Van Deursen Varga; Rosana Lima Viana; Antônio Henrique França Costa; Clédisson Geraldo dos Santos Júnior; Antonio Aledo",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104574",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104574",
+  "added": "2026-12-14",
+  "themes": [
+   "rural"
+  ],
+  "summary": "Analyses how governance through delay sustains conflict and produces slow violence in a Quilombola territory in Brazil."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "What do potential participants value in Community Supported Agriculture? Insights from a discrete choice experiment in Flanders, Belgium",
+  "authors": "Helena Tavernier; Iris Vanermen; Kato Van Ruymbeke; Liesbet Vranken; Erwin Wauters",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104576",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104576",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "rural"
+  ],
+  "summary": "Uses a discrete choice experiment in Flanders to identify what potential participants value in Community Supported Agriculture."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-11",
+  "title": "Farm structure, ownership and non-family labour on Spanish bovine holdings: evidence from the 2020 Agricultural Census",
+  "authors": "Sebastián Jesús Moya Durán; Juan Manuel García-González",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104573",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104573",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "labor"
+  ],
+  "summary": "Uses the 2020 Agricultural Census to describe farm structure, ownership and non-family labour on Spanish bovine holdings."
+ },
+ {
+  "journal": "Journal of Rural Studies",
+  "group": "Rural & land",
+  "date": "2026-12-12",
+  "title": "From belonging to action: The role of place attachment in shaping farmers’ pro-environmental behavior in Hamun Wetland",
+  "authors": "Zeynab Hallaj; Negin Fallah Haghighi; Naser Valizadeh; Tuyet-Anh T. Le",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jrurstud.2026.104551",
+  "url": "https://doi.org/10.1016/j.jrurstud.2026.104551",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "resources"
+  ],
+  "summary": "Examines how place attachment shapes farmers' pro-environmental behavior in the Hamun Wetland."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-07",
+  "title": "Overestimated potential: Nonlinear effects of land-use mix on the efficiency and equity of accessibility in Beijing’s 15-minute life circles",
+  "authors": "Huixin Zhou; Weilong Kong; Yuanji Song; Dingyang Zhou; Guanghui Jiang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108456",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108456",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "policy"
+  ],
+  "summary": "Finds nonlinear effects of land-use mix on the efficiency and equity of accessibility in Beijing's 15-minute life circles."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-07",
+  "title": "From consolidation to sustained cultivation: Institutional mechanisms and evolutionary game analysis of fit-for-purpose farmland governance",
+  "authors": "Jie Sun; Xiaoxing Qi; Liming Liu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108454",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108454",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "agfood"
+  ],
+  "summary": "Uses institutional and evolutionary game analysis to study how farmland consolidation can lead to sustained cultivation."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-07",
+  "title": "The formation of urban–rural continuums along the Silk Road in Asia’s Drylands",
+  "authors": "Jiquan Chen; Zhenhai Liu; Nurul Mujahid; Ranjeet John; Venkatesh Kolluru; Lifeng Zhao; Li Tian; Sakshi Saraf; Wei Fang; Peilei Fan; Zutao Ouyang; Beyza Sat; Hogeun Park; Jingyan Chen",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108458",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108458",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "policy"
+  ],
+  "summary": "Describes the formation of urban–rural continuums along the Silk Road in Asia's drylands."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-07",
+  "title": "Rural well-being under watershed land-use regulation: Striving, even thriving individually, but struggling collectively",
+  "authors": "Anusha Lamsal; René H. Germain; Valerie Luzadis; Eddie Bevilacqua",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108457",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108457",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "resources"
+  ],
+  "summary": "Examines rural well-being under watershed land-use regulation, contrasting individual and collective outcomes."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-08",
+  "title": "Operationalizing Climate City Contracts in urban planning: A social-ecological spatial methodology",
+  "authors": "Matteo Giacomelli; Beatrice Mosso; Irene Carrozzo; Stefano Salata; Ettore Francesco Bompard; Andrea Arcidiacono",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108450",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108450",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "policy"
+  ],
+  "summary": "Develops a social-ecological spatial methodology to operationalize Climate City Contracts in urban planning."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-08",
+  "title": "Private developer-led serviced land development in Lagos State, Nigeria: Infrastructure provision, implementation practices and access to land and housing",
+  "authors": "Olusegun Adefolawiyo Osotimehin; Abiola Benjamin Obayomi; Ayodeji Adedayo Odebode",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108459",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108459",
+  "added": "2026-12-14",
+  "themes": [
+   "housing"
+  ],
+  "summary": "Examines private developer-led serviced land development in Lagos and its implications for infrastructure and access to land and housing."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-09",
+  "title": "Risks of stranded assets in the livestock industry: Pathways for adaptive management of land use",
+  "authors": "Jianxin Guo; Kaiwei Zhu; Xiaoling Song; Jiangjing Zhou",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108462",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108462",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "climate"
+  ],
+  "summary": "Assesses stranded-asset risks in the livestock industry and pathways for adaptive land-use management."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-09",
+  "title": "Decoupling land degradation from coal extraction? Policy-guided land-use trajectories in China’s Shendong coalfield",
+  "authors": "Chao Chen; Yanling Zhao; Yibo Yuan",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108466",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108466",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "policy"
+  ],
+  "summary": "Traces policy-guided land-use trajectories in China's Shendong coalfield to assess decoupling of land degradation from coal extraction."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "Do property rights influence households’ resilience to climate change? Insights from WAEMU land tenure systems",
+  "authors": "Abra Nicole Awume; Essossinam Ali",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108464",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108464",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "climate"
+  ],
+  "summary": "Asks whether property rights influence households' resilience to climate change under WAEMU land tenure systems."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "Beyond fragmentation: Cluster farming, input bundles, sustainable practices, and harvest losses in Ethiopia",
+  "authors": "Guyo Godana Dureti",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108452",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108452",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "rural"
+  ],
+  "summary": "Studies cluster farming in Ethiopia in relation to input bundles, sustainable practices and harvest losses."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "Structural drivers and land-user motivations shaping landscape change in Alentejo, Portugal: A qualitative analysis",
+  "authors": "Selma B. Pena; Francesca Poggi; Patrícia Pereira; Ana Müller; Natália Cunha; Cecília Delgado; Iva Miranda Pires; Beatriz Romão",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108455",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108455",
+  "added": "2026-12-14",
+  "themes": [
+   "rural"
+  ],
+  "summary": "Qualitatively analyses structural drivers and land-user motivations behind landscape change in Alentejo, Portugal."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "Read between the lines: Analyze comprehensive plans in Texas Triangle megaregion cities through natural language processing",
+  "authors": "Jiani Guo; Shunhua Bai",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108446",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108446",
+  "added": "2026-12-14",
+  "themes": [
+   "policy",
+   "digital"
+  ],
+  "summary": "Applies natural language processing to comprehensive plans of cities in the Texas Triangle megaregion."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-10",
+  "title": "Investigating context-dependent relationships between urban morphology and ecological resilience within a rust belt region: Evidence from Northeast China",
+  "authors": "Yuyu Wei; Dongyan Wang; Yuanbo Bu; Yajun Hu; Songze Wu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108465",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108465",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "policy"
+  ],
+  "summary": "Investigates context-dependent relationships between urban morphology and ecological resilience in Northeast China's rust belt."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-11",
+  "title": "How close are you? a multi-scale assessment of accessibility differentiation and built-Environment influences in Macau’s x-minute city",
+  "authors": "Tinghuan Xian; Chun-Ming Hsieh; Yaheng Ye",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108451",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108451",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "policy"
+  ],
+  "summary": "Assesses multi-scale accessibility differences and built-environment influences in Macau's x-minute city."
+ },
+ {
+  "journal": "Land Use Policy",
+  "group": "Rural & land",
+  "date": "2026-12-11",
+  "title": "Beyond individual decisions: How network structure shapes farmland transfer and land concentration in rural China",
+  "authors": "Tingting Fang; Yihu Zhou; Lei Wang; Xuejun Duan; Cifang Wu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.landusepol.2026.108460",
+  "url": "https://doi.org/10.1016/j.landusepol.2026.108460",
+  "added": "2026-12-14",
+  "themes": [
+   "rural",
+   "markets"
+  ],
+  "summary": "Shows how network structure shapes farmland transfer and land concentration in rural China."
+ },
+ {
+  "journal": "Growth and Change",
+  "group": "Rural & land",
+  "date": "2026-12-09",
+  "title": "Peculiarities of Domestic Wastewater Advanced Treatment in Small Settlements of Armenia",
+  "authors": "Varuzhan L. Shamyan; Aram A. Sahakyan; Gor G. Poghosyan; Armenuhi S. Minasyan",
+  "keywords": "",
+  "abstract": "Issues related to the necessity of providing domestic wastewater treatment plants in small settlements of the Republic of Armenia (RA) are considered, both in settlements with developed infrastructure and in those lacking it. Untreated or insufficiently treated domestic wastewater is often discharged into surface water bodies, which over time may lead to the degradation of already scarce water resources. From this perspective, closed water bodies are particularly vulnerable, including Armenia's recognized strategic source of drinking water—Lake Sevan—as well as small rivers, due to their limited mixing capacity and low self‐purification potential. In recent years, wastewater generated in nearby settlements has been transported into the lake, posing a serious environmental threat. Similar conditions are observed in other regions of Armenia, particularly in the Ararat Valley. Since the hydrogeological network of RA is mainly composed of small rivers and streams, the preservation of their ecosystems becomes especially important and requires comprehensive solutions. Therefore, the development of new or the improvement of existing domestic wastewater treatment schemes for small settlements is highly relevant. This study aims to develop alternative solutions for wastewater treatment applicable both to centralized systems serving small settlements and to decentralized systems designed for individual households. Domestic wastewater of small settlements. The proposed approaches enable efficient wastewater treatment under natural conditions while requiring minimal resources. At the design stage, analytical methods are introduced for selecting appropriate treatment facilities, allowing their practical implementation under real operating conditions. The novelty of this research lies in the development of technological schemes based on average daily wastewater flow rates, which allow for more standardized approaches in the selection of treatment facilities and advanced wastewater treatment methods. Analytical calculations are also presented for determining and estimating the required area of biological treatment facilities, which may help fill gaps in existing construction standards and regulatory documents.",
+  "doi": "10.1111/grow.70165",
+  "url": "https://doi.org/10.1111/grow.70165",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "rural"
+  ],
+  "summary": "Considers the provision of advanced domestic wastewater treatment in small settlements of Armenia."
+ },
+ {
+  "journal": "American Journal of Agricultural Economics",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-08",
+  "title": "The livelihood impacts of Newcastle disease vaccine delivery: experimental evidence from Tanzania",
+  "authors": "Paul Jasper; Abraham Ngowi; Andrew Catley; Ida Brzezinska; Erwin Bulte; Madhav Vaidyanathan; Ashika Sharma; Philemon Wambura; Katharine Tjasink; Lamyaa Al‐Riyami",
+  "keywords": "",
+  "abstract": "Poultry farming is widely regarded as a low‐cost, high‐reward opportunity for rural households in Africa. A major constraint in smallholder poultry production is Newcastle disease. We use a cluster randomized controlled trial to evaluate the impact of facilitating access to Newcastle disease vaccination for smallholders in Tanzania, based on a community‐vaccinator delivery strategy. Although levels of Newcastle disease vaccination declined during the trial, overall our intervention increased the uptake of Newcastle disease vaccines, which reduced chicken mortality, increased average flock size by 12%–16%, increased chicken consumption and income from chicken sales, and increased the average number of meals consumed per day. However, this did not translate into improvements in other nutrition outcomes or noticeable increases in overall household income. Chickens are also not used as a pathway to other business or economic activities. Instead, they are a flexible asset and are sold to meet predicted and unexpected cash needs. Overall, we find small impacts on poverty as measured using the Poverty Probability Index for Tanzania, though poultry production remains a small‐scale, low‐input backyard activity. We document two additional notable findings. First, the intervention invites some husbands to displace their spouses as the main reported chicken manager. Second, it was difficult to incentivize community‐vaccinators to continue delivering services. The adoption level in treatment villages drops from 63% in the first vaccination round to 40% after six rounds of vaccination.",
+  "doi": "10.1002/ajae.70111",
+  "url": "https://doi.org/10.1002/ajae.70111",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "rural"
+  ],
+  "summary": "Uses a cluster randomized controlled trial in Tanzania to evaluate the livelihood impacts of Newcastle disease vaccine delivery for smallholder poultry."
+ },
+ {
+  "journal": "Applied Economic Perspectives and Policy",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-08",
+  "title": "Are Beginning Farms Less Efficient? Evidence From Census of Agriculture Microdata",
+  "authors": "Syed Fuad; Valentina Hartarska; Denis Nadolnyak",
+  "keywords": "",
+  "abstract": "Beginning farmers, those with 10 or fewer years of experience, account for roughly 30% of US farm operators and will replace those now retiring. Yet evidence on how their efficiency compares with established farms is limited, and few studies examine what drives any gap. Using 2022 Census of Agriculture microdata, we match beginning and established farms with similar resources and compare them in two ways: how close each farm operates to the best practice of farms using the same technology, and how far that technology itself sits below the best available across both groups. The first is technical efficiency, the second is the technology gap ratio, and their product, metatechnical efficiency, places both groups on a common benchmark. Beginning farms operate closer to their own group frontier than matched established farms, indicating higher technical efficiency. However, they face a lower technology gap ratio, meaning their group frontier lies farther below the common metafrontier. This technology gap more than offsets their technical efficiency advantage, leaving beginning farms with lower metatechnical efficiency than established farms. The results imply that the efficiency disadvantage of beginning farms is concentrated in the technology component rather than in the within‐group efficiency component. Federal programs supporting new entrants should prioritize capital access, land acquisition, and technology adoption over operator training alone.",
+  "doi": "10.1002/aepp.70147",
+  "url": "https://doi.org/10.1002/aepp.70147",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood"
+  ],
+  "summary": "Uses Census of Agriculture microdata to compare the efficiency of beginning and established US farms."
+ },
+ {
+  "journal": "Applied Economic Perspectives and Policy",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-08",
+  "title": "The Global Effectiveness of Pesticide Policy Instruments: A Systematic Literature Review",
+  "authors": "Bignon William Tossou; Marine Coinon; Robert Finger; Christian Stetter; Niklas Möhring",
+  "keywords": "",
+  "abstract": "Reducing pesticide use and associated risks is a global agricultural policy priority, yet whether existing policy instruments deliver on these ambitions remains largely unknown. We conduct a pre‐registered, global systematic review of 166 ex‐post assessments drawn from 114 articles (1960–2024) that evaluate the effectiveness of pesticide policy instruments across three outcomes: pesticide use, pesticide risk, and behavioral change. We find that effectiveness is context‐ and outcome‐dependent, and that reducing pesticide risks requires coordinated policy mixes still lacking empirical support. We identify five priority areas for improving pesticide policy effectiveness and call for a shift toward risk‐informed governance.",
+  "doi": "10.1002/aepp.70148",
+  "url": "https://doi.org/10.1002/aepp.70148",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "policy"
+  ],
+  "summary": "Systematically reviews 166 ex-post assessments of the effectiveness of pesticide policy instruments worldwide."
+ },
+ {
+  "journal": "Applied Economic Perspectives and Policy",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-11",
+  "title": "Consumer Responses to Inflation: Implications for US Household Food Waste",
+  "authors": "Ran Li; Brian E. Roe; Roni A. Neff; Corey B. Welcher",
+  "keywords": "",
+  "abstract": "We explore how household food waste corresponds to inflation using 12 waves of the National Household Food Waste Tracking Survey (2021–2025), in which nationally representative cross‐sections of households report the discarded food in their homes over the previous 7 days ( N = 8412). Exploiting regional variation in food‐at‐home inflation, we find a significant negative correlation between US food price inflation and household food waste. However, in a single cross‐sectional assessment, consumers perceiving greater food price inflation reported more waste and were substantially more likely to adopt inflation mitigation behaviors. In our data, these mitigation responses exert competing pressures on waste: some tactics (e.g., shopping more carefully) are associated with less waste, while others are associated with more, at both the intensive margin (e.g., switching to cheaper brands) and the extensive margin (e.g., eating more meals at home).",
+  "doi": "10.1002/aepp.70146",
+  "url": "https://doi.org/10.1002/aepp.70146",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "markets"
+  ],
+  "summary": "Uses 12 waves of a national tracking survey (2021–2025) to explore how US household food waste corresponds to inflation."
+ },
+ {
+  "journal": "Food Policy",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-10",
+  "title": "From students to households: spillover effects of a school nutrition program on household animal-protein consumption in rural China",
+  "authors": "Ming Gao; Wenchao Cui; Siwei Chen",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.foodpol.2026.103230",
+  "url": "https://doi.org/10.1016/j.foodpol.2026.103230",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "health"
+  ],
+  "summary": "Studies spillovers from a school nutrition program to household animal-protein consumption in rural China."
+ },
+ {
+  "journal": "Food Policy",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-12",
+  "title": "Addressing diet-related chronic disease through national policy: Examining the challenges of implementing a multisectoral healthy eating policy in Bolivia",
+  "authors": "Andrew D. Jones; Lesli Hoey; Ramiro Llanque",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.foodpol.2026.103246",
+  "url": "https://doi.org/10.1016/j.foodpol.2026.103246",
+  "added": "2026-12-14",
+  "themes": [
+   "health",
+   "agfood"
+  ],
+  "summary": "Examines the challenges of implementing a multisectoral healthy eating policy in Bolivia."
+ },
+ {
+  "journal": "Food Policy",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-13",
+  "title": "Can improved South-South trade connectivity mitigate the agricultural impacts of economic sanctions? A multi-regional computable general equilibrium scenario analysis of Iran as a sanction-prone developing economy",
+  "authors": "Seyed Mohammad Fahimifard; Mahdi Roshan",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.foodpol.2026.103249",
+  "url": "https://doi.org/10.1016/j.foodpol.2026.103249",
+  "added": "2026-12-14",
+  "themes": [
+   "markets",
+   "agfood"
+  ],
+  "summary": "Uses a multi-regional CGE scenario analysis of Iran to ask whether South-South trade connectivity can mitigate the agricultural impacts of sanctions."
+ },
+ {
+  "journal": "Food Policy",
+  "group": "Agricultural & applied economics",
+  "date": "2026-12-14",
+  "title": "Can private credentials compensate for limited regulatory oversight? Consumer valuation of food safety signals in the U.S. home kitchen market",
+  "authors": "Suraj Gurung; Lijun Angelia Chen; Alexandre Magnier; Zhifeng Gao",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.foodpol.2026.103248",
+  "url": "https://doi.org/10.1016/j.foodpol.2026.103248",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "markets"
+  ],
+  "summary": "Estimates consumer valuation of food safety signals in the US home kitchen market."
+ },
+ {
+  "journal": "Journal of Environmental Economics and Management",
+  "group": "Environment & resource economics",
+  "date": "2026-12-08",
+  "title": "Does flood insurance help neighborhoods recover from flooding?",
+  "authors": "Sébastien Box-Couillard; Yilan Xu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jeem.2026.103455",
+  "url": "https://doi.org/10.1016/j.jeem.2026.103455",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "housing"
+  ],
+  "summary": "Asks whether flood insurance helps neighborhoods recover from flooding."
+ },
+ {
+  "journal": "Journal of Environmental Economics and Management",
+  "group": "Environment & resource economics",
+  "date": "2026-12-08",
+  "title": "Understanding carbon leakage",
+  "authors": "Christoph Böhringer; Knut Einar Rosendahl",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jeem.2026.103457",
+  "url": "https://doi.org/10.1016/j.jeem.2026.103457",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "markets"
+  ],
+  "summary": "Analyses the mechanisms behind carbon leakage."
+ },
+ {
+  "journal": "Journal of Environmental Economics and Management",
+  "group": "Environment & resource economics",
+  "date": "2026-12-10",
+  "title": "Retaining population with water? Irrigation policies and depopulation in Spain over the long term",
+  "authors": "Ignacio Cazcarro; Miguel Martín-Retortillo; Guillermo Rodríguez-López; Ana Serrano; Javier Silvestre",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jeem.2026.103458",
+  "url": "https://doi.org/10.1016/j.jeem.2026.103458",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "rural"
+  ],
+  "summary": "Examines whether irrigation policies retained population in Spain over the long term."
+ },
+ {
+  "journal": "Journal of Environmental Economics and Management",
+  "group": "Environment & resource economics",
+  "date": "2026-12-10",
+  "title": "Gold-plate or glint: Market structure and capital investment in U.S. Power plants",
+  "authors": "Madeline Yozwiak",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jeem.2026.103456",
+  "url": "https://doi.org/10.1016/j.jeem.2026.103456",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "markets"
+  ],
+  "summary": "Studies how market structure affects capital investment in US power plants."
+ },
+ {
+  "journal": "Journal of Environmental Economics and Management",
+  "group": "Environment & resource economics",
+  "date": "2026-12-12",
+  "title": "Carbon taxes vs. Carbon sinks: Optimal forest regulation in general equilibrium",
+  "authors": "Eljas Aalto",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jeem.2026.103460",
+  "url": "https://doi.org/10.1016/j.jeem.2026.103460",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "resources"
+  ],
+  "summary": "Analyses optimal forest regulation in general equilibrium, comparing carbon taxes with carbon sinks."
+ },
+ {
+  "journal": "Journal of Environmental Economics and Management",
+  "group": "Environment & resource economics",
+  "date": "2026-12-12",
+  "title": "Higher fuel prices and walking behavior: Evidence from Germany",
+  "authors": "Boyi Yuan",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.jeem.2026.103459",
+  "url": "https://doi.org/10.1016/j.jeem.2026.103459",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "health"
+  ],
+  "summary": "Uses German evidence to study how higher fuel prices affect walking behavior."
+ },
+ {
+  "journal": "Journal of the Association of Environmental and Resource Economists",
+  "group": "Environment & resource economics",
+  "date": "2026-12-07",
+  "title": "Dynamic Investment in Ecosystem Restoration",
+  "authors": "Jonah Danziger; Andrew J. Plantinga",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1086/745261",
+  "url": "https://doi.org/10.1086/745261",
+  "added": "2026-12-14",
+  "themes": [
+   "resources"
+  ],
+  "summary": "Models dynamic investment in ecosystem restoration."
+ },
+ {
+  "journal": "Land Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-09",
+  "title": "Does the Development of Aquavoltaics Policy Affect Farmland Price?",
+  "authors": "Hung-Hao Chang; Yu-You Liou",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.3368/le.103.3.091525-0080r2",
+  "url": "https://doi.org/10.3368/le.103.3.091525-0080r2",
+  "added": "2026-12-14",
+  "themes": [
+   "markets",
+   "agfood"
+  ],
+  "summary": "Asks whether aquavoltaics policy development affects farmland prices."
+ },
+ {
+  "journal": "Land Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-09",
+  "title": "Revealing the economic consequences of wildlife disease via lottery-rationed hunting data",
+  "authors": "Qin Xu; Wiktor (Vic) Adamowicz; Martin K. Luckert; John Pattison-Williams; Maria Dobbin; Anne Hubbs; Margo Pybus; Evelyn Merrill",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.3368/le.103.3.112924-0116r1",
+  "url": "https://doi.org/10.3368/le.103.3.112924-0116r1",
+  "added": "2026-12-14",
+  "themes": [
+   "resources"
+  ],
+  "summary": "Uses lottery-rationed hunting data to reveal the economic consequences of wildlife disease."
+ },
+ {
+  "journal": "Land Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-09",
+  "title": "Giving support to the oath approach in stated preference surveys based on evidence from a lie detection mechanism",
+  "authors": "Romain Crastes dit Sourd; Pierre-Alexandre Mahieu; Ewa Zawojska",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.3368/le.103.2.103124-0102r1",
+  "url": "https://doi.org/10.3368/le.103.2.103124-0102r1",
+  "added": "2026-12-14",
+  "themes": [
+   "resources"
+  ],
+  "summary": "Tests the oath approach in stated preference surveys using a lie detection mechanism."
+ },
+ {
+  "journal": "Land Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-09",
+  "title": "Additionality in the Conservation Reserve Enhancement Program",
+  "authors": "Rin Futara; Erik Lichtenberg",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.3368/le.103.2.022626-0032r",
+  "url": "https://doi.org/10.3368/le.103.2.022626-0032r",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "agfood"
+  ],
+  "summary": "Assesses additionality in the Conservation Reserve Enhancement Program."
+ },
+ {
+  "journal": "Land Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-09",
+  "title": "Private Goods, Defensive Expenditures, and the Willingness to Pay for Improved Air Quality",
+  "authors": "V. Kerry Smith; Min Qiang Zhao",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.3368/le.103.3.110724-0104r1",
+  "url": "https://doi.org/10.3368/le.103.3.110724-0104r1",
+  "added": "2026-12-14",
+  "themes": [
+   "health"
+  ],
+  "summary": "Relates private goods and defensive expenditures to willingness to pay for improved air quality."
+ },
+ {
+  "journal": "Land Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-09",
+  "title": "The Effect of Correctional and Rehabilitation Facilities on Property Values",
+  "authors": "Allyson Emblom-Hooe",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.3368/le.103.3.090925-0077r1",
+  "url": "https://doi.org/10.3368/le.103.3.090925-0077r1",
+  "added": "2026-12-14",
+  "themes": [
+   "housing"
+  ],
+  "summary": "Estimates the effect of correctional and rehabilitation facilities on property values."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-08",
+  "title": "The role of organic farming in landscape conservation",
+  "authors": "Emilien Veron; Raja Chakir",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109312",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109312",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "resources"
+  ],
+  "summary": "Examines the role of organic farming in landscape conservation."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-10",
+  "title": "The commensurability problem in Kapp’s theory of social costs: A conceptual response from the Japanese political economy of the environment",
+  "authors": "Toshikazu Yamakawa",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109330",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109330",
+  "added": "2026-12-14",
+  "themes": [
+   "resources"
+  ],
+  "summary": "Offers a conceptual response, from Japanese environmental political economy, to the commensurability problem in Kapp's theory of social costs."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-11",
+  "title": "Consolidating ecological economics",
+  "authors": "Arild Vatn",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109342",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109342",
+  "added": "2026-12-14",
+  "themes": [
+   "resources"
+  ],
+  "summary": "Reflects on consolidating ecological economics as a field."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-11",
+  "title": "German farmers' intentions to adopt modern silvopastoral systems, self-identity, and climate change risk perceptions",
+  "authors": "Magdalena Sophia Pallauf; Stephan von Cramon-Taubadel; Silke Hüttel",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109344",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109344",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "climate"
+  ],
+  "summary": "Relates German farmers' intentions to adopt silvopastoral systems to self-identity and climate change risk perceptions."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-12",
+  "title": "Organic transition in EU agriculture: an analysis of environmental pressures and economic outcomes",
+  "authors": "Zelda Brutti; Marzia Freo",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109343",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109343",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "resources"
+  ],
+  "summary": "Analyses environmental pressures and economic outcomes of the organic transition in EU agriculture."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-14",
+  "title": "Moving without cooling: residential mobility and persistent heat exposure in Vienna",
+  "authors": "Michael Friesenecker; Thomas Neier; Thomas Thaler",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109353",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109353",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "housing"
+  ],
+  "summary": "Examines residential mobility and persistent heat exposure in Vienna."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-14",
+  "title": "The value of avoided impacts: making the case for climate adaptation and resilience finance",
+  "authors": "Nepomuk Dunz; Arthur Hrast Essenfelder; Irene Monasterolo; Veruska Muccione",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109350",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109350",
+  "added": "2026-12-14",
+  "themes": [
+   "climate"
+  ],
+  "summary": "Makes the case for climate adaptation and resilience finance through the value of avoided impacts."
+ },
+ {
+  "journal": "Ecological Economics",
+  "group": "Environment & resource economics",
+  "date": "2026-12-14",
+  "title": "The effectiveness of tree-planting PES in food supply chains: ecological and behavioral effects of a buyer-led PES in West African cocoa",
+  "authors": "Federico Cammelli; Thomas Addoah; Constant Yves Adou Yao; Norina Anna Furrer; Sami Blaise Kambire; Johan Six; Rachael Devorah Garrett",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.ecolecon.2026.109327",
+  "url": "https://doi.org/10.1016/j.ecolecon.2026.109327",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "agfood"
+  ],
+  "summary": "Evaluates the ecological and behavioral effects of a buyer-led tree-planting PES scheme in West African cocoa supply chains."
+ },
+ {
+  "journal": "Urban Studies",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Staking claims on uneven ground, Indigenous rights to the city in Bogotá",
+  "authors": "Andres F. Ramirez; Antonia Agreda",
+  "keywords": "",
+  "abstract": "International frameworks endorse Indigenous sovereignty and autonomy, yet the application of these rights in cities remains contested. In Colombia, despite celebrated multicultural reforms, Indigenous populations in the city are often rendered invisible to the state. The legal recognition of the Muisca and Inga communities as cabildos in Bogotá during the 1990s marked the beginning of formal Indigenous claims to urban rights, which later extended to a dozen other cabildos and led to the creation of an Indigenous consultative council in 2015. Many other Indigenous communities, however, still lack formal recognition, which has sparked criticism and protest. The Indigenous collective of Autoridades Indigenas en Bakatá occupied Bogotá’s National Park and employed the social practice of the minga to demand equivalent rights as other Indigenous people in Bogotá. Through document analysis and interviews, we examine how Bogotá’s regulatory framework simultaneously includes and excludes Indigenous peoples, legitimizing certain forms of Indigenous urban presence while delegitimizing others. Through comparative case study analysis of Indigenous urban struggles for rights in Bogotá, we argue that Decree 612 expanded institutional access without transferring the state’s authority to determine who may participate as a permanent Indigenous representative. These differentiated legal positions reveal both the gains of urban Indigenous organizing and the limits of multicultural recognition.",
+  "doi": "10.1177/00420980261505810",
+  "url": "https://doi.org/10.1177/00420980261505810",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Examines how Indigenous rights to the city are claimed and contested in Bogotá."
+ },
+ {
+  "journal": "Urban Studies",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Governing the ungoverned: Institutional fragmentation and infrastructural risk in the smart city",
+  "authors": "Waqas Nawaz Khan; Farman Ullah Khan; Vanina Adoriana Trifan; Junrui Zhang",
+  "keywords": "",
+  "abstract": "This study reconceptualizes cybersecurity in smart cities as a problem of urban governance rather than a technical deficit. We introduce cybersecurity debt to describe the cumulative institutional exposure that accrues when the pace of digital deployment outstrips the pace at which cities build, document, and enforce the governance capacity to secure it. We define the construct against its neighbors, specifying the conditions under which governance lag becomes debt rather than ordinary implementation delay. Drawing on the International Risk Governance Council framework, Technological Frames Theory, and urban governance scholarship, we analyze 7 cities—Amsterdam, Barcelona, New York City, Seoul, Singapore, Tallinn, and Toronto—across 2015–2022 (56 city-years). Critical document analysis of policy, procurement, and audit records is the primary method, supported by a Cybersecurity Debt Score (CDS) that indexes digital expansion against documented governance capacity. Three governance configurations emerge: fragmented coordination, centralized symbolic compliance, and integrated anticipatory governance. CDS is strongly associated with digital project volume, weakly associated with reported incidents, and not significantly associated with response time; we therefore treat it as a diagnostic of institutional exposure rather than a predictor of incident outcomes, and we discuss disclosure bias and rival explanations at length. We further situate the argument in debates on AI urbanism and the post-smart city, arguing that machine-speed urban systems shorten the interval in which governance can catch up and therefore make cybersecurity debt more, not less, consequential. The contribution is conceptual, methodological and practical: a governance-centered construct, a transparent diagnostic index, and configuration-specific policy prescriptions.",
+  "doi": "10.1177/00420980261509121",
+  "url": "https://doi.org/10.1177/00420980261509121",
+  "added": "2026-12-14",
+  "themes": [
+   "digital",
+   "policy"
+  ],
+  "summary": "Reconceptualizes smart-city cybersecurity as an urban governance problem, introducing the notion of cybersecurity debt."
+ },
+ {
+  "journal": "Urban Studies",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-13",
+  "title": "Agglomeration, economic restructuring, and the geographical divergence of Black and White housing cost-adjusted wages, 1940–2019",
+  "authors": "Maximilian Buchholz; Jovan Sheshbaradaran; Carolina Reid",
+  "keywords": "",
+  "abstract": "A growing body of research demonstrates a strong relationship between the size and density of urban regions and racial income inequality. We contribute to this literature by calculating housing cost-adjusted (HCA) wages in U.S. cities from 1940 to 2019 for Black and White households. We find that prior to the industrial restructuring of the 1970s and 1980s, both groups saw the highest HCA wages in similar places, such as large manufacturing regions like Chicago and Detroit, as well as cities like San Francisco and Washington, DC. Since 1980, however, there has been a sharp geographical divergence in HCA wages between Black and White households, a trend that has accelerated since 2000. High-HCA-wage locations for White households have become large, superstar urban regions, whereas the highest HCA wages for Black households are increasingly found in smaller and suburban places. This divergence is primarily happening among the college-educated; non-college households have low HCA wages everywhere, regardless of race. We also find that while Black working-age populations increase in places with higher HCA wages, this is not true for White workers. Finally, we show that high HCA wages for White households tend to coincide with better amenities, whereas this is less the case for Black households. The one exception is commute times, which are longer in high-HCA-wage cities. Overall, this research shows that the places offering high opportunity for Black households are increasingly distinct from those for White households, with implications for theorizing urban inequality.",
+  "doi": "10.1177/00420980261505294",
+  "url": "https://doi.org/10.1177/00420980261505294",
+  "added": "2026-12-14",
+  "themes": [
+   "labor",
+   "housing"
+  ],
+  "summary": "Calculates housing cost-adjusted wages in US cities, 1940–2019, to trace the geographical divergence of Black and White wages."
+ },
+ {
+  "journal": "Urban Studies",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-13",
+  "title": "Policy models and intra-urban difference: Territorialising cycling promotion in Mexico City",
+  "authors": "Thomas van Laake",
+  "keywords": "",
+  "abstract": "In recent decades, cities around the world have adopted cycling policies to achieve sustainability and livability goals. However, as ‘best practice’ models circulate globally, cycling promotion has often been aligned with neoliberal urban governance agendas. Examining the situated arrival and later recirculation of cycling policies in Mexico City and its metropolitan area, this article proposes an intra-urban perspective on the mobilisation of policy. Drawing on Latin American conceptualisations of territory, this analysis outlines how territorial hierarchies and socio-material conditions within cities mediate the adoption and implementation of policies. It suggests that closer attention to the logics informing the siting and replication of policies within urban jurisdictions can contribute to analyses of the reproduction and contestation of hegemonic and colonial modes of policymaking.",
+  "doi": "10.1177/00420980261505819",
+  "url": "https://doi.org/10.1177/00420980261505819",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "policy"
+  ],
+  "summary": "Examines how circulating cycling policy models are territorialised within Mexico City."
+ },
+ {
+  "journal": "Urban Studies",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-13",
+  "title": "Governing urban health (in)equity: Territorial stigmatisation and collective (health)care in the periphery of Rome",
+  "authors": "Vasiliki Fragkaki; Luca Negrogno",
+  "keywords": "",
+  "abstract": "Urban health inequities are increasingly understood as outcomes of structural social, economic and environmental determinants, yet less attention is paid to how they are actively produced through urban governance, regeneration and security policies. This paper argues that inequities emerge through governance rationalities that classify, represent and differentially intervene in urban space. Territorial stigmatisation, by distinguishing neighbourhoods as spaces for investment or management, reproduces unequal access to material, institutional and political conditions shaping health. Drawing on critical urban studies and urban health, the paper examines Quarticciolo, a historically marginalised neighbourhood in Rome recently designated for the extension of the Italian government’s Caivano model. Contrasting state-led security-oriented regeneration with the community practices of the Ambulatorio Popolare Roma Est and Quarticciolo Ribelle network, it identifies an alternative model of urban health governance grounded in redistribution, participation and collective care. Health equity is thus a question of spatial justice and democratic governance, requiring transformation of the political rationalities through which urban populations and everyday life are governed.",
+  "doi": "10.1177/00420980261507850",
+  "url": "https://doi.org/10.1177/00420980261507850",
+  "added": "2026-12-14",
+  "themes": [
+   "health",
+   "policy"
+  ],
+  "summary": "Analyses how urban governance, regeneration and security policies produce health inequities in the periphery of Rome."
+ },
+ {
+  "journal": "Urban Studies",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-13",
+  "title": "Vegan cities and carnist countryside? The geography of meat(less) diets in the Netherlands",
+  "authors": "Bram van Vulpen; Willem Rogier Boterman",
+  "keywords": "",
+  "abstract": "Little is known about urban–rural differences in meat consumption and the role of local context in shaping them. Contrasts between what we term ‘plant-forward urbanism’ and ‘carnist ruralism’ are part of environmental debates and urban–rural identity politics in affluent countries. This paper explains local variation in vegan, vegetarian, flexitarian and meat-eating diets in the Netherlands. To do so, we propose a new framework with compositional clustering and a more varied set of local contexts, including livestock farming, political turf and food environment. Drawing on georeferenced survey data, this paper examines how composition and context are associated with meat reduction. Using multilevel regression analysis, we show that although compositional clustering accounts for much of the urban–rural variation, contextual effects are substantively meaningful. Independent of individual background, Dutch residents of highly progressive local communities are more likely to be flexitarian, whereas those living in areas marked by strong populist radical right support or intensive livestock farming are more likely to be meat eaters. Overall, these findings suggest that local political and agricultural contexts help shape meat(less) lifestyle choices.",
+  "doi": "10.1177/00420980261507932",
+  "url": "https://doi.org/10.1177/00420980261507932",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "rural"
+  ],
+  "summary": "Studies urban–rural differences in meat consumption in the Netherlands and the role of local context."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-11-30",
+  "title": "The temporal and spatial dynamics of transit-induced gentrification: Evidence from Taipei's Xinzhuang Line",
+  "authors": "Tzu-Ling Chen; Wei-Jan Hsu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107900",
+  "url": "https://doi.org/10.1016/j.cities.2026.107900",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "housing"
+  ],
+  "summary": "Examines the temporal and spatial dynamics of transit-induced gentrification along Taipei's Xinzhuang Line."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-11-30",
+  "title": "Assessing the impact of corruption practices and socio-political interference on construction project delivery in Nigeria",
+  "authors": "Arinzechukwu Victor Okanya; Somtoochukwu Chukwunonso Okafor",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107899",
+  "url": "https://doi.org/10.1016/j.cities.2026.107899",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Assesses the impact of corruption and socio-political interference on construction project delivery in Nigeria."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Green space without access: What density and governance reveal about the 15- and 30-minute city in Kumasi, Ghana",
+  "authors": "Frederick Abagna; Isaac Quaye; Michael Osei Asibey",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107835",
+  "url": "https://doi.org/10.1016/j.cities.2026.107835",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Uses density and governance to assess green space access under the 15- and 30-minute city in Kumasi, Ghana."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Urban sensing meets multimodal LLMs: A systematic review and framework for human-centric urban intelligence",
+  "authors": "Haoxiang Zhao; Tianming Liu; Yuan Lai",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107847",
+  "url": "https://doi.org/10.1016/j.cities.2026.107847",
+  "added": "2026-12-14",
+  "themes": [
+   "digital"
+  ],
+  "summary": "Systematically reviews multimodal LLMs in urban sensing and proposes a framework for human-centric urban intelligence."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Do people linger on greener streets? Nonlinear associations between visible street greenery and pedestrian duration on Adelaide main streets",
+  "authors": "Linglue Xia; David Kroll; Ehsan Sharifi; Zeqing Li",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107901",
+  "url": "https://doi.org/10.1016/j.cities.2026.107901",
+  "added": "2026-12-14",
+  "themes": [
+   "health"
+  ],
+  "summary": "Examines nonlinear associations between visible street greenery and how long pedestrians linger on Adelaide main streets."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "From informal to “symbiotic” innovation systems: The evolution of peri-urban housing opportunities in Northern Zhongguancun Science City, Beijing",
+  "authors": "Ran Liu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107869",
+  "url": "https://doi.org/10.1016/j.cities.2026.107869",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "digital"
+  ],
+  "summary": "Traces the evolution of peri-urban housing opportunities in Beijing's Northern Zhongguancun Science City."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Why do some cities implement circular economy more effectively than others?",
+  "authors": "Sébastien Bourdin; Julian Kirchherr",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107894",
+  "url": "https://doi.org/10.1016/j.cities.2026.107894",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "policy"
+  ],
+  "summary": "Asks why some cities implement the circular economy more effectively than others."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Transparency matters: Evaluating the impact of informal environmental regulation on urban energy transition",
+  "authors": "Zhiqiang Cheng; Jinyang Cai; Xueli Chen",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107889",
+  "url": "https://doi.org/10.1016/j.cities.2026.107889",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "policy"
+  ],
+  "summary": "Evaluates the impact of informal environmental regulation (transparency) on urban energy transition."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Unraveling the evolution of rural human–settlement coordination in China through a population–land–building framework",
+  "authors": "Juan Tang; Weifeng Qiao; Chen Li; Houxing Gao; Meng Yu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107872",
+  "url": "https://doi.org/10.1016/j.cities.2026.107872",
+  "added": "2026-12-14",
+  "themes": [
+   "rural"
+  ],
+  "summary": "Uses a population–land–building framework to trace rural human–settlement coordination in China."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Place branding and urban governance mechanisms in Korea's free outdoor advertising zones",
+  "authors": "Taejun (David) Lee",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107592",
+  "url": "https://doi.org/10.1016/j.cities.2026.107592",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Examines place branding and urban governance mechanisms in Korea's free outdoor advertising zones."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Scaling wheelchair-accessible street audits with participatory Photovoice and multimodal large language models",
+  "authors": "Wenqi Zhang; Hualong Qiu; Haiyuan Quan; Ning Qiu; Yi Lu; Yuxiao Jiang; Linchuan Yang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107821",
+  "url": "https://doi.org/10.1016/j.cities.2026.107821",
+  "added": "2026-12-14",
+  "themes": [
+   "digital",
+   "transport"
+  ],
+  "summary": "Scales wheelchair-accessible street audits using participatory Photovoice and multimodal large language models."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Can public spaces drive climate adaptation? Learning from Barcelona's network of climate shelters",
+  "authors": "Aldo Moccia; Carlos Alonso-Montolio; Helena Coch",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107818",
+  "url": "https://doi.org/10.1016/j.cities.2026.107818",
+  "added": "2026-12-14",
+  "themes": [
+   "climate"
+  ],
+  "summary": "Draws lessons from Barcelona's network of climate shelters on public spaces and climate adaptation."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Uncovering spatial determinants of residents' flood prevention behavior using a geospatially explainable artificial intelligence framework",
+  "authors": "Hongbo Zhao; Haobo Li; Zhaoya Gong; Songyan Li; Yue Qi; Shaozhen Cao; Li Yue; Tianshun Gu; Shaojian Wang; Zhibin Ren",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107809",
+  "url": "https://doi.org/10.1016/j.cities.2026.107809",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "digital"
+  ],
+  "summary": "Uses a geospatially explainable AI framework to uncover spatial determinants of residents' flood prevention behavior."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "Planning, politics, and trust: Unpacking the anticipatory action trust deficit in climate disaster risk reduction in Kumasi, Ghana",
+  "authors": "Francisca Agyei; Daniella Korkor Lawson; Cyril Djangmah Nartey; Eugenia Ofori-Gyamfi; Michael Osei Asibey",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107833",
+  "url": "https://doi.org/10.1016/j.cities.2026.107833",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "policy"
+  ],
+  "summary": "Unpacks the trust deficit in anticipatory action for climate disaster risk reduction in Kumasi, Ghana."
+ },
+ {
+  "journal": "Cities",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "How can peripheral areas achieve latecomer economic catch-up? A perspective based on returning to hometowns for entrepreneurship",
+  "authors": "Zhibiao Zeng; Zongping Cao",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.cities.2026.107874",
+  "url": "https://doi.org/10.1016/j.cities.2026.107874",
+  "added": "2026-12-14",
+  "themes": [
+   "policy",
+   "labor"
+  ],
+  "summary": "Examines return-to-hometown entrepreneurship as a route to economic catch-up for peripheral areas."
+ },
+ {
+  "journal": "International Journal of Urban and Regional Research",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-10",
+  "title": "THE LOGIC OF DIRECTED EXPERIMENTATION : State Orchestration, Scale Politics, and Spatial Governance in the Yangtze River Delta",
+  "authors": "Renzhong Wei; Min Yang",
+  "keywords": "",
+  "abstract": "In this article we aim to investigate a key question in urban and regional governance: How do mega‐regions achieve coordinated development despite profound administrative fragmentation and the absence of formal supralocal authority? Based on a historical‐institutionalist analysis of policy evolution in China's Yangtze River Delta (YRD) from 1982 to 2018, we theorize this process as ‘directed experimentation’. This mechanism selectively upscales local policy innovations into national spatial strategies through critical junctures and scalar bargaining. The YRD's four‐stage trajectory reveals a nonlinear logic: rather than replacing hierarchy with networks, coordination emerged through the iterative interplay of central direction and local agency—a co‐adaptive process in which the state both enables and constrains experimentation. These findings challenge network‐centric governance models, showing that hierarchical state power does not simply recede; instead, it is actively redeployed to direct, arbitrate, and codify regional experiments. This framework advances theories of multi‐level governance and state spatial restructuring by integrating historical institutionalism with the politics of scale, offering a power‐sensitive account of mega‐region coordination amid administrative fragmentation.",
+  "doi": "10.1111/1468-2427.70167",
+  "url": "https://doi.org/10.1111/1468-2427.70167",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Uses historical-institutional analysis to explain how the Yangtze River Delta mega-region coordinates development despite administrative fragmentation."
+ },
+ {
+  "journal": "Journal of Urban Affairs",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Fare-free transit: A catalyst for social inclusion and access to opportunity?",
+  "authors": "Joel Mendez",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/07352166.2026.2774109",
+  "url": "https://doi.org/10.1080/07352166.2026.2774109",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "policy"
+  ],
+  "summary": "Asks whether fare-free transit promotes social inclusion and access to opportunity."
+ },
+ {
+  "journal": "Journal of Urban Affairs",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Geodemographic profiling and tenant datafication in financialized rental housing",
+  "authors": "Andrew Crosby",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/07352166.2026.2775009",
+  "url": "https://doi.org/10.1080/07352166.2026.2775009",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "digital"
+  ],
+  "summary": "Examines geodemographic profiling and tenant datafication in financialized rental housing."
+ },
+ {
+  "journal": "Journal of Urban Affairs",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Shelter for all, exit for some: How an unwelcoming federal environment constrains the integration of unhoused asylum-seekers at the local level",
+  "authors": "Kimberly Carr; Ryan Allen; Xochitl de Anda Arellanes",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/07352166.2026.2766987",
+  "url": "https://doi.org/10.1080/07352166.2026.2766987",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "labor"
+  ],
+  "summary": "Shows how the federal environment constrains local integration of unhoused asylum-seekers."
+ },
+ {
+  "journal": "Journal of Urban Affairs",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-09",
+  "title": "The social infrastructural capacity of public libraries: Socio-spatial configurations and the uneven production of social cohesion",
+  "authors": "Patricia Aelbrecht",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/07352166.2026.2775016",
+  "url": "https://doi.org/10.1080/07352166.2026.2775016",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Examines the social infrastructural capacity of public libraries and the uneven production of social cohesion."
+ },
+ {
+  "journal": "Journal of Urban Affairs",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-11",
+  "title": "‘Let us speak!’: Struggling toward collaborative land-use planning in New York City",
+  "authors": "Daniel Iskhakov",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/07352166.2026.2775012",
+  "url": "https://doi.org/10.1080/07352166.2026.2775012",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Examines struggles toward collaborative land-use planning in New York City."
+ },
+ {
+  "journal": "Computers, Environment and Urban Systems",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Modeling perceived cycling safety with identified situational risks and self-collected cyclist-perspective images: An MLLM-enabled methodology",
+  "authors": "Nanxi Su; Qizheng Wu; Yan Li; Ying Long",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.compenvurbsys.2026.102569",
+  "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102569",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "digital"
+  ],
+  "summary": "Models perceived cycling safety using cyclist-perspective images and a multimodal LLM-enabled methodology."
+ },
+ {
+  "journal": "Computers, Environment and Urban Systems",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-11",
+  "title": "Discovering spatial and socioeconomic patterns of public views on transportation facilities: A prompt-based LLM approach",
+  "authors": "Yingrui Zhao; Kathleen Stewart",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.compenvurbsys.2026.102576",
+  "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102576",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "digital"
+  ],
+  "summary": "Uses a prompt-based LLM approach to uncover spatial and socioeconomic patterns in public views on transportation facilities."
+ },
+ {
+  "journal": "Computers, Environment and Urban Systems",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-12",
+  "title": "National mapping of China's urban villages with rooftops and population based on VHR satellite imagery and deep semantic segmentation",
+  "authors": "Shiying Yuan; Bowen Niu; Yinghui Sun; Weiru Zhou; Yukun Chen; Xuan Zhou; Yuxuan Ren; Yifang Zhang; Haocheng Kong; Boan Chen; Bingbo Gao; Jianyu Yang; Xiaolu Yan; Fengqin Yan; Jianhua Gong; Gaofei Yin; Jianxi Huang; Jiantao Liu; Quanlong Feng",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.compenvurbsys.2026.102578",
+  "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102578",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "digital"
+  ],
+  "summary": "Maps China's urban villages nationally using very-high-resolution satellite imagery and deep semantic segmentation."
+ },
+ {
+  "journal": "Computers, Environment and Urban Systems",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-12",
+  "title": "Spatial disparities in fire shelter accessibility: Capacity challenges in the Palisades and Eaton fires",
+  "authors": "Su Yeon Han; Yubin Lee; Jooyoung Yoo; Jeon-Young Kang; Jinwoo Park; Soe W. Myint; Eunsang Cho; Xin Gu; Joon-Seok Kim",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.compenvurbsys.2026.102564",
+  "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102564",
+  "added": "2026-12-14",
+  "themes": [
+   "climate"
+  ],
+  "summary": "Analyses spatial disparities in fire shelter accessibility during the Palisades and Eaton fires."
+ },
+ {
+  "journal": "Computers, Environment and Urban Systems",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-13",
+  "title": "Integrating multiple spatial dependencies into GNNs for intra-urban OD flow prediction",
+  "authors": "Lin Luo; Xiping Yang; Zhiyuan Zhao; Jiyuan Li; Rui An; Kaihang Zheng; Jiayu Liu; Jing Yao",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.compenvurbsys.2026.102581",
+  "url": "https://doi.org/10.1016/j.compenvurbsys.2026.102581",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "digital"
+  ],
+  "summary": "Integrates multiple spatial dependencies into graph neural networks for intra-urban origin–destination flow prediction."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-01",
+  "title": "What share of daily local car trips is potentially suitable for low-cost, short-range electric vehicles? A scenario-based screening framework integrating demographics, infrastructure, and trip purpose",
+  "authors": "Zhao Wang; Chenxi Wang; Ye Liu; Wenlong Shang; Ondrej Havran; Dingsong Cui; Dongyao Jia; Chengcheng Xu; David Watling; Haibo Chen",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105345",
+  "url": "https://doi.org/10.1016/j.tra.2026.105345",
+  "added": "2026-12-14",
+  "themes": [
+   "transport"
+  ],
+  "summary": "Proposes a screening framework to estimate the share of daily local car trips suitable for low-cost, short-range electric vehicles."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Heterogeneous connectivity patterns in maritime networks: A multi-type quantile gravity analysis of direct and multicall connections",
+  "authors": "Aythami Santana-Padrón; Casiano Manrique-de-Lara-Peñate; Jorge V. Perez-Rodriguez",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105400",
+  "url": "https://doi.org/10.1016/j.tra.2026.105400",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "markets"
+  ],
+  "summary": "Applies a multi-type quantile gravity analysis to direct and multicall connections in maritime networks."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "The computational transformation of air transport: Intersections of technology, strategy, and regulation",
+  "authors": "Sebastian Wandelt; Ming Zhou; Mikio Takebayashi; Kashin Sugishita; Tao Feng; Xiaoqian Sun",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105405",
+  "url": "https://doi.org/10.1016/j.tra.2026.105405",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "digital"
+  ],
+  "summary": "Reviews the computational transformation of air transport across technology, strategy and regulation."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-08",
+  "title": "Do more chargers mean better charging? LLM-derived perception-weighted effective supply for public EV charging accessibility across Chinese urban morphologies",
+  "authors": "Junli Liu; Yanzhan Chen; Yuhan Wang; Yinggui Zhang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105391",
+  "url": "https://doi.org/10.1016/j.tra.2026.105391",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "digital"
+  ],
+  "summary": "Uses LLM-derived perception weights to assess effective public EV charging accessibility across Chinese urban morphologies."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-09",
+  "title": "Why don’t people use their preferred transport modes for daily travel? The ‘status quo bias’ perspective",
+  "authors": "Pengfei Xu; Xiaodong Guan; Donggen Wang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105404",
+  "url": "https://doi.org/10.1016/j.tra.2026.105404",
+  "added": "2026-12-14",
+  "themes": [
+   "transport"
+  ],
+  "summary": "Uses a status quo bias perspective to explain why people do not use their preferred transport modes for daily travel."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-09",
+  "title": "Modeling e-bike route choice in Washington, DC: A path size logit approach",
+  "authors": "Yiheng Qian; Zehui Yin; Darren M. Scott; Xiang Yan",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105409",
+  "url": "https://doi.org/10.1016/j.tra.2026.105409",
+  "added": "2026-12-14",
+  "themes": [
+   "transport"
+  ],
+  "summary": "Models e-bike route choice in Washington, DC with a path size logit approach."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-09",
+  "title": "Analyzing and predicting multidirectional cyclist-pedestrian interactive behaviors in different road environments",
+  "authors": "Qiuyun Luan; Bo Du; Cheng Zhang; Jun Shen",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105408",
+  "url": "https://doi.org/10.1016/j.tra.2026.105408",
+  "added": "2026-12-14",
+  "themes": [
+   "transport"
+  ],
+  "summary": "Analyses and predicts cyclist–pedestrian interactive behaviors across road environments."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-10",
+  "title": "Generative artificial intelligence in air transportation: A future workforce perspective on impact, challenges, and policy",
+  "authors": "Xiaoqian Sun; Shuang Wang; Zhuoming Du; Sebastian Wandelt",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105402",
+  "url": "https://doi.org/10.1016/j.tra.2026.105402",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "digital",
+   "labor"
+  ],
+  "summary": "Considers the impact, challenges and policy implications of generative AI in air transportation from a workforce perspective."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-10",
+  "title": "Behavioural modelling of public transport users: understanding fare payers and evaders’ mode and route choices",
+  "authors": "Sebastián Raveau; Jaime Soza-Parra; Angel Cantillo",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105412",
+  "url": "https://doi.org/10.1016/j.tra.2026.105412",
+  "added": "2026-12-14",
+  "themes": [
+   "transport"
+  ],
+  "summary": "Models the mode and route choices of public transport fare payers and evaders."
+ },
+ {
+  "journal": "Transportation Research Part A: Policy and Practice",
+  "group": "Urban / spatial / econ geography",
+  "date": "2026-12-13",
+  "title": "The impact of inter-prefectural transportation plans on traffic flow and disparities",
+  "authors": "Yuki Shiraishi",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.tra.2026.105416",
+  "url": "https://doi.org/10.1016/j.tra.2026.105416",
+  "added": "2026-12-14",
+  "themes": [
+   "transport",
+   "policy"
+  ],
+  "summary": "Assesses the impact of inter-prefectural transportation plans on traffic flow and disparities."
+ },
+ {
+  "journal": "Applied Spatial Analysis and Policy",
+  "group": "Core regional science",
+  "date": "2026-12-07",
+  "title": "A Structured Workflow for Spatio–Temporal Point-Pattern Analysis of Robberies: A Practical Methodological Guide with an Application to San Pedro de la Paz, Chile",
+  "authors": "Libia Lara Carrion; Tarik Faouzi; Antonello Maruotti; Emilio Porcu; Luis Firinguetti Limone; Luis Gomez; Glenn Muschert",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s12061-026-10098-9",
+  "url": "https://doi.org/10.1007/s12061-026-10098-9",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Presents a structured workflow for spatio-temporal point-pattern analysis of robberies, applied to San Pedro de la Paz, Chile."
+ },
+ {
+  "journal": "Applied Spatial Analysis and Policy",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Financial Development, Economic Diversification, and Environmental Sustainability in Asia: Uncovering Spatial Interdependence and Cross-Border Relationships",
+  "authors": "Junaid Zahid; Atteq Ur Rehman; Dr Irfan Ahmad Chatha; Ihtisham Ul Haq; Muhammad Waseem",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s12061-026-10100-4",
+  "url": "https://doi.org/10.1007/s12061-026-10100-4",
+  "added": "2026-12-14",
+  "themes": [
+   "climate",
+   "markets"
+  ],
+  "summary": "Examines spatial interdependence among financial development, economic diversification and environmental sustainability in Asia."
+ },
+ {
+  "journal": "Applied Spatial Analysis and Policy",
+  "group": "Core regional science",
+  "date": "2026-12-09",
+  "title": "Spatially Uneven Urban Village Redevelopment in China: Historical Surname Concentration, Governance-Related Conditions, and Policy Implementation",
+  "authors": "Tuo Zhang; Xiuyan Liu",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s12061-026-10106-y",
+  "url": "https://doi.org/10.1007/s12061-026-10106-y",
+  "added": "2026-12-14",
+  "themes": [
+   "housing",
+   "policy"
+  ],
+  "summary": "Relates spatially uneven urban village redevelopment in China to historical surname concentration and governance conditions."
+ },
+ {
+  "journal": "Applied Spatial Analysis and Policy",
+  "group": "Core regional science",
+  "date": "2026-12-09",
+  "title": "A GIS-Based Multi-Objective Optimization Framework for Mixed-Use Brownfield Redevelopment",
+  "authors": "Hamed Zibaei; Mohammad Saadi Mesgari",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s12061-026-10104-0",
+  "url": "https://doi.org/10.1007/s12061-026-10104-0",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Proposes a GIS-based multi-objective optimization framework for mixed-use brownfield redevelopment."
+ },
+ {
+  "journal": "Asia-Pacific Journal of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-11",
+  "title": "Sustainable supply chain management practices in coffee-processing micro enterprises: implementation levels and factors influencing adoption in Northern Thailand",
+  "authors": "Ngamjai Boonrahong; Farhad Zulfiqar; Avishek Datta; Takuji W. Tsusaka; Anil Kumar Anal; Muhammad Yaseen",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s41685-026-00451-8",
+  "url": "https://doi.org/10.1007/s41685-026-00451-8",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "markets"
+  ],
+  "summary": "Assesses implementation and adoption factors of sustainable supply chain practices in coffee-processing micro enterprises in Northern Thailand."
+ },
+ {
+  "journal": "Asia-Pacific Journal of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "Regional productivity dynamics in Korea’s bioindustry: technological–scale misalignment and heterogeneous development regimes",
+  "authors": "Nan Wang; Seungho Kang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s41685-026-00458-1",
+  "url": "https://doi.org/10.1007/s41685-026-00458-1",
+  "added": "2026-12-14",
+  "themes": [
+   "policy",
+   "markets"
+  ],
+  "summary": "Analyses regional productivity dynamics in Korea's bioindustry."
+ },
+ {
+  "journal": "Asia-Pacific Journal of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "Perceived AI and blockchain adoption and digital HRM performance in Vietnamese SMEs: a structural equation modeling approach",
+  "authors": "Md. Monirul Islam; Cao Thi Thuong; Redar Hameed Ali; Md. Saiful Islam",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s41685-026-00456-3",
+  "url": "https://doi.org/10.1007/s41685-026-00456-3",
+  "added": "2026-12-14",
+  "themes": [
+   "digital",
+   "labor"
+  ],
+  "summary": "Uses structural equation modeling to relate perceived AI and blockchain adoption to digital HRM performance in Vietnamese SMEs."
+ },
+ {
+  "journal": "Asia-Pacific Journal of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "Spillover effects of public investment on intra-regional labor productivity: evidence from a transition economy",
+  "authors": "Thu Huong Pham; Thi Thuy Vinh Nguyen; Thi Hoai Thuong Ho; Thi Tuong Anh Nguyen",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s41685-026-00452-7",
+  "url": "https://doi.org/10.1007/s41685-026-00452-7",
+  "added": "2026-12-14",
+  "themes": [
+   "policy",
+   "labor"
+  ],
+  "summary": "Estimates spillover effects of public investment on intra-regional labor productivity in a transition economy."
+ },
+ {
+  "journal": "Asia-Pacific Journal of Regional Science",
+  "group": "Core regional science",
+  "date": "2026-12-14",
+  "title": "Input–output simulation to envision potentials and trade-offs for a net-zero Vietnam by 2050",
+  "authors": "Anh Quynh Tang; Takeshi Mizunoya",
+  "keywords": "",
+  "abstract": "To achieve policy commitments toward achieving net-zero emissions by 2050, Vietnam has identified a domestic emission trading system (ETS) as a pivotal mechanism for mobilizing self-sufficient finance in deep decarbonization. Although the necessary legal frameworks are being established, quantitative research simulating the long-term macroeconomic impacts and sectoral effectiveness of a domestic ETS in Vietnam remains limited. This paper addresses this gap by employing a dynamic environmentally extended input–output framework to analyze potential decarbonization pathways and economic consequences through the 2050 horizon. Our findings indicate that structural economic shifts, complemented by the price signals of a domestic ETS, can drive substantial reductions in greenhouse gas emission, but current mitigation technologies are insufficient to reach the absolute net-zero target by midcentury. This underscores the critical mitigation gap between high-level policy ambitions and technological reality. To bridge this shortfall, we argue that the Vietnamese government must prioritize strategic technology transfer and intensive R&D into innovative, low-cost and high-efficiency solutions. Achieving carbon neutrality requires a two-pronged approach: a robust domestic carbon market integrated with accelerated technological transition. In addition, synergy is essential for ensuring environmental integrity and sustained economic resilience in a changing global climate landscape.",
+  "doi": "10.1007/s41685-026-00453-6",
+  "url": "https://doi.org/10.1007/s41685-026-00453-6",
+  "added": "2026-12-14",
+  "themes": [
+   "climate"
+  ],
+  "summary": "Uses input–output simulation to explore potentials and trade-offs of an emission trading system for a net-zero Vietnam by 2050."
+ },
+ {
+  "journal": "Economic Systems Research",
+  "group": "Core regional science",
+  "date": "2026-12-12",
+  "title": "Who ‘produces’ the tax component of GDP? A cross-country assessment with old and new estimation methods",
+  "authors": "Tamas Revesz",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1080/09535314.2026.2746610",
+  "url": "https://doi.org/10.1080/09535314.2026.2746610",
+  "added": "2026-12-14",
+  "themes": [
+   "markets"
+  ],
+  "summary": "Assesses across countries which industries 'produce' the tax component of GDP, using old and new estimation methods."
+ },
+ {
+  "journal": "Socio-Economic Planning Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Public-support conversion efficiency in Brazilian agribusiness: A structurally safeguarded hierarchical fuzzy index and state-level panel application",
+  "authors": "Rogério Buchala; Camila Pires Cremasco; Luís Roberto Almeida Gabriel Filho",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.seps.2026.102671",
+  "url": "https://doi.org/10.1016/j.seps.2026.102671",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "policy"
+  ],
+  "summary": "Builds a hierarchical fuzzy index of public-support conversion efficiency in Brazilian agribusiness with a state-level panel application."
+ },
+ {
+  "journal": "Socio-Economic Planning Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Optimal financing strategies and trade credit contract design for green supply chain facing selling-points related demand risk",
+  "authors": "Ishani Ray; Samarjit Kar",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.seps.2026.102663",
+  "url": "https://doi.org/10.1016/j.seps.2026.102663",
+  "added": "2026-12-14",
+  "themes": [
+   "markets",
+   "climate"
+  ],
+  "summary": "Analyses optimal financing strategies and trade credit contract design for green supply chains under demand risk."
+ },
+ {
+  "journal": "Socio-Economic Planning Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-09",
+  "title": "A dynamical and graph-theoretic study of skill acquisition on unemployment",
+  "authors": "Jyoti Maurya; Ashutosh Upadhayay; A.K. Misra",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.seps.2026.102654",
+  "url": "https://doi.org/10.1016/j.seps.2026.102654",
+  "added": "2026-12-14",
+  "themes": [
+   "labor"
+  ],
+  "summary": "Presents a dynamical and graph-theoretic study of how skill acquisition affects unemployment."
+ },
+ {
+  "journal": "Socio-Economic Planning Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-10",
+  "title": "Bi-objective bilevel network interdiction models for sex trafficking disruption",
+  "authors": "Daniel B. Lopes da Silva; Thomas C. Sharkey; Yongjia Song; Kayse L. Maass",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.seps.2026.102673",
+  "url": "https://doi.org/10.1016/j.seps.2026.102673",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Develops bi-objective bilevel network interdiction models for disrupting sex trafficking."
+ },
+ {
+  "journal": "Socio-Economic Planning Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-10",
+  "title": "Behavioral demand management for sustainable campus dining: An integrated spatiotemporal optimization approach",
+  "authors": "Xinlan Luo; Yang Hu; Wei Zhu; De Wang",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.seps.2026.102684",
+  "url": "https://doi.org/10.1016/j.seps.2026.102684",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood"
+  ],
+  "summary": "Proposes a spatiotemporal optimization approach to behavioral demand management for sustainable campus dining."
+ },
+ {
+  "journal": "Socio-Economic Planning Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-10",
+  "title": "AI policy priorities and the meaning of progress: Structural change and human-centred objectives",
+  "authors": "Alessia Forciniti",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1016/j.seps.2026.102677",
+  "url": "https://doi.org/10.1016/j.seps.2026.102677",
+  "added": "2026-12-14",
+  "themes": [
+   "digital",
+   "policy"
+  ],
+  "summary": "Examines AI policy priorities in terms of structural change and human-centred objectives."
+ },
+ {
+  "journal": "REGION",
+  "group": "Core regional science",
+  "date": "2026-12-09",
+  "title": "Determinants of Acacia Decurrens Tree Commercialization in Northwest Ethiopia",
+  "authors": "Amelework Biresaw; Mengistu Ketema; Tesfaye Lemma; Chanyalew Seyoum",
+  "keywords": "",
+  "abstract": "The commercial production of Acacia decurrens (AD) trees is a climate-smart agricultural practice promoted in Ethiopia. However, the commercialization level of AD tree growers and its determinants have not yet been investigated in Ethiopia or in the study area. Hence, our research aimed to identify the determinants of AD tree growers' commercialization levels using cross-sectional data obtained from 385 randomly selected rural households in Awi Zone. Descriptive statistics, HCI (Household Commercialization Index) and two-limit Tobit model were employed for data analysis. Results show that the mean quantity of AD produced was 46.97 m3, of which 32.44m3 was sold. Based on commercialization index score, only a few respondents (7.53%) fell into the high level of commercialization category, indicating that there was a significant variation across the sample respondents in terms of their level of AD commercialization. A two-limit Tobit result shows that being male-headed, AD farming experience, extension access, amount of land allocation for AD, unit price, access to seedling, yield, and mobile phone ownership positively and significantly influenced the level of AD commercialization. Conversely, the level of commercialization is negatively influenced by the distance between the AD woodlot and the main road. Hence, better intervention policies need to be designed to integrate AD producers into the market, ensuring the continuity of AD production and the growth of sustainable development.",
+  "doi": "10.18335/region.v13i2.599",
+  "url": "https://doi.org/10.18335/region.v13i2.599",
+  "added": "2026-12-14",
+  "themes": [
+   "resources",
+   "agfood"
+  ],
+  "summary": "Investigates the commercialization level of Acacia decurrens tree growers in Northwest Ethiopia and its determinants."
+ },
+ {
+  "journal": "Letters in Spatial and Resource Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-12",
+  "title": "Bayesian estimation of the dynamic spatial durbin panel model: theory and simulation evidence from a comparison with quasi-maximum likelihood and the generalized method of moments",
+  "authors": "I. Gede Nyoman Mindra Jaya; Henk Folmer",
+  "keywords": "",
+  "abstract": "",
+  "doi": "10.1007/s12076-026-00457-y",
+  "url": "https://doi.org/10.1007/s12076-026-00457-y",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Compares Bayesian estimation of the dynamic spatial Durbin panel model with quasi-maximum likelihood and GMM via simulation."
+ },
+ {
+  "journal": "Letters in Spatial and Resource Sciences",
+  "group": "Core regional science",
+  "date": "2026-12-12",
+  "title": "Shared memories of my friend Harry Kelejian",
+  "authors": "Ingmar R. Prucha",
+  "keywords": "",
+  "abstract": "Professor Harry H. Kelejian passed away in 2024. During his outstanding and influential career as a leading econometrician, Harry Kelejian made many important contributions. This article is not an obituary, rather, for this volume in honor of Harry Kelejian, I was asked by its editors to share and report on some selected aspects of my personal and professional interactions with my dear friend, co-author and colleague.",
+  "doi": "10.1007/s12076-026-00459-w",
+  "url": "https://doi.org/10.1007/s12076-026-00459-w",
+  "added": "2026-12-14",
+  "themes": [
+   "policy"
+  ],
+  "summary": "Shares personal memories of the late econometrician Harry Kelejian for a volume in his honor."
+ },
+ {
+  "journal": "Journal of Regional Analysis and Policy",
+  "group": "Core regional science",
+  "date": "2026-12-06",
+  "title": "Access to Elder Care and Gender Labor Force Participation Gaps",
+  "authors": "Tessa Conroy; Steven Deller",
+  "keywords": "",
+  "abstract": "As the U.S. population ages, the demand for elder care will increase significantly. While much attention has focused on the strain this may place on the healthcare system, it will also create substantial challenges for families, particularly in providing care for aging relatives. Evidence shows that caregiving responsibilities, like childcare, disproportionately fall on women. As such, the rising need for elder care is likely to further burden women, with growing evidence that this negatively affects their labor market outcomes. This study examines the relationship between access to elder care services and differences in labor force participation between men and women using data for U.S. counties. Consistent with limited existing research, we find that counties with a higher concentration of elder care facilities tend to have smaller differences between men and women’s labor force participation rates. These findings suggest that addressing chronic labor shortages may require expanding access to elder care as part of a broader policy strategy.",
+  "doi": "10.68479/001c.176994",
+  "url": "https://doi.org/10.68479/001c.176994",
+  "added": "2026-12-14",
+  "themes": [
+   "labor",
+   "health"
+  ],
+  "summary": "Examines how access to elder care relates to gender gaps in labor force participation in the US."
+ },
+ {
+  "journal": "Journal of Regional Analysis and Policy",
+  "group": "Core regional science",
+  "date": "2026-12-06",
+  "title": "Economic Contributions and Supply-Chain Linkages of Oklahoma’s Goat Industry: An Input–Output Analysis",
+  "authors": "Bolanle Atilola; Wesley Whittaker; Nirodha De Silva; Newton Nyairo; James Arati; Shannon Briggs; Michael Hamilton",
+  "keywords": "",
+  "abstract": "Oklahoma is one of the leading goat-producing states in the U.S., but few studies have evaluated the goat industry’s role within the state economy. Using 2022 Census of Agriculture sales data and 2022 IMPLAN regional accounts, this study estimates the backward and forward linkages of Oklahoma goat production. Findings from the backward-linkage analysis reveal that the industry supports about 170 jobs, $1.80 million in labor income, $9.99 million in value added, and $10.51 million in output. Results from the forward-linkage model show that the goat sector adds approximately 11 downstream jobs and $4.41 million in downstream output beyond its direct impact. Combining estimates from both models while accounting for double-counting of the direct impact, findings reveal that Oklahoma’s goat industry supported 181 jobs, $2.33 million in labor income, $10.71 million in value added, and $14.93 million in output.",
+  "doi": "10.68479/001c.176995",
+  "url": "https://doi.org/10.68479/001c.176995",
+  "added": "2026-12-14",
+  "themes": [
+   "agfood",
+   "markets"
+  ],
+  "summary": "Uses 2022 Census of Agriculture and IMPLAN data to estimate the economic contributions and supply-chain linkages of Oklahoma's goat industry."
+ },
+ {
+  "journal": "Journal of Economic Structures",
+  "group": "Core regional science",
+  "date": "2026-12-08",
+  "title": "Productive articulation of Sonora with the Mexican economy: an interregional input-output analysis",
+  "authors": "Rodrigo Morales-López; Mario Alberto Mendoza-Sánchez",
+  "keywords": "",
+  "abstract": "This article characterizes Sonora’s productive articulation with the national productive structure by applying the hypothetical extraction method, complemented with net linkages, to Mexico’s 2018 multi-state input-output matrix. Unlike single-region studies, this approach captures Sonora’s articulation both internally and with the other 31 states, in its magnitude, composition, and dependence. Sonora ranks twelfth by gross output, but eighth by its backward and forward linkages, and its net linkages indicate that the state and the rest of the country rely on each other in similar proportions. This articulation rests on three productive complexes, agro-food, mining-metallurgical, and technology-based manufacturing. Sonora acts as a bridge between the center and the south, from which it buys energy inputs and trade and business services, and the northern border, to which it sells inputs for export manufacturing and construction. This supply of inputs to the domestic market separates Sonora from the export platforms of Chihuahua and Baja California. The states whose output depends most on Sonora form a block in the northwest, so its articulation has national reach through composition and local weight through dependence. These findings inform the design of industrial policy at the regional scale.",
+  "doi": "10.1186/s40008-026-00393-6",
+  "url": "https://doi.org/10.1186/s40008-026-00393-6",
+  "added": "2026-12-14",
+  "themes": [
+   "markets"
+  ],
+  "summary": "Applies hypothetical extraction to Mexico's 2018 multi-state input-output matrix to characterize Sonora's linkages with the national economy."
+ },
+ {
+  "journal": "Journal of Economic Structures",
+  "group": "Core regional science",
+  "date": "2026-12-10",
+  "title": "The role of financial inclusion on households’ fertility outcomes: evidence from Ethiopia",
+  "authors": "Tazeb Bisset",
+  "keywords": "",
+  "abstract": "Drawing on Becker’s (1960) economic theory of fertility, this paper examines the role of traditional and digital financial inclusion​ on the fertility outcomes of Ethiopian households. In doing so, the study relies on two waves of nationally representative panel data from the Ethiopian Socio-Economic Panel Survey (2018/19 and 2021/22). The empirical results reveal that traditional financial access negatively and significantly shapes the number of children per Ethiopian household. This negative effect also holds true for households using digital financial services, though it is slightly smaller and less significant than for traditional finance. Additionally, the mechanistic analyses highlighted that this effect is transmitted through three suggestive channels: enhancing households’ non-farm business, savings, and labo​r force participation. Finally, the heterogeneity analysis highlights a striking divergence: while access to traditional finance has a negative effect on fertility outcomes among urban-residing and female-headed households, digital financial inclusion actually exerts a positive effect on the fertility outcomes of households dwelling in rural areas.",
+  "doi": "10.1186/s40008-026-00390-9",
+  "url": "https://doi.org/10.1186/s40008-026-00390-9",
+  "added": "2026-12-14",
+  "themes": [
+   "health",
+   "policy"
+  ],
+  "summary": "Uses two waves of nationally representative panel data to examine how traditional and digital financial inclusion relate to household fertility in Ethiopia."
  }
 ]
