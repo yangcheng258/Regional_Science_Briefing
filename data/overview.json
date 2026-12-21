@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "window_note": "Weekly update 2026-12-14: papers created in Crossref since 2026-11-30 (1-week window plus overlap; W=1, cap 15 per journal; Cities and Land Use Policy capped at 15); book reviews, corrections and editorial-board notices excluded; inbox empty; Elsevier API reachable but abstract text still unauthorized from the cloud (no abstracts), 23 new papers carry Crossref-deposited abstracts; themes and one-sentence summaries assigned per paper.",
+ "updated": "2026-12-21",
+ "window_note": "Weekly update 2026-12-21: papers created in Crossref since 2026-11-01, deduplicated against the archive (1-week window plus back-catch for earlier capped journals; W=1, cap 15 per journal; Cities capped at 15 with a large backlog); book reviews, corrections, retractions, issue-information and editorial-board notices excluded; inbox empty; Elsevier API reachable but abstract text still unauthorized from the cloud (no abstracts); 23 new papers carry Crossref-deposited abstracts; themes and one-sentence summaries assigned per paper.",
  "themes": [
   [
    "China's regional & urban transformation",
@@ -59,7 +59,7 @@
   {
    "id": "digital",
    "label": "AI & digital economy",
-   "desc": "AI adoption & exposure, digital transformation, skills demand, crowdfunding, digital talent."
+   "desc": "AI adoption & exposure, digital transformation, skills demand, crowdfunding, digital talent, data centers & local jobs."
   },
   {
    "id": "labor",
